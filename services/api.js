@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const API_BASE_URL = 'https://healway-nu.vercel.app';
+// const API_BASE_URL = 'http://192.168.1.12:3000';
 
 // Storage keys
 const STORAGE_KEYS = {
